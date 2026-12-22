@@ -14,7 +14,6 @@ Open the Local address shown in the terminal (usually http://localhost:5173).
 | Portal                  | Email                      | Password   | Opens   |
 |-------------------------|----------------------------|------------|---------|
 | Class Representative    | cr@svcengg.edu.in          | Cr@12345   | /       |
-| Class Representative    | 1ve24cs080@svcengg.edu.in  | Cr@12345   | /       |
 | Lab Technician          | labtech@svcengg.edu.in     | Lab@12345  | /lab    |
 | Managing Director (MD)  | md@svcengg.edu.in          | Md@12345   | /md     |
 | Dean                    | dean@svcengg.edu.in        | Dean@12345 | /dean   |
